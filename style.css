@@ -1,0 +1,109 @@
+/* --- ТАЛАП: Базалық стильдер --- */
+body {
+    font-family: 'Verdana', sans-serif;
+    font-size: 18px;
+    margin: 0;
+    color: #333333;
+}
+
+/* --- ТАЛАП: Skip to Main Content (Accessibility) --- */
+.skip {
+    position: absolute;
+    top: -40px; /* Көрінбей тұрады */
+    left: 0;
+    background: #bf1722;
+    color: white;
+    padding: 8px;
+    z-index: 100;
+}
+.skip:focus {
+    top: 0; /* Фокус түскенде көрінеді */
+}
+
+/* --- Тақырып және мәзір --- */
+header, footer {
+    background-color: #1a252f;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+
+/* --- ТАЛАП: Nav элементін inline-block ету және енін реттеу --- */
+nav {
+    background-color: #2c3e50;
+    padding: 10px;
+    display: inline-block;
+    width: 80%;
+}
+nav ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    text-align: center;
+}
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* --- ТАЛАП: Li стилін комментарийге алу (өшіру) --- */
+/*
+li {
+    display: inline-block;
+    width: 150px;
+}
+*/
+
+/* --- ТАЛАП: Nav ішіндегі суреттер (10% ені) --- */
+nav img {
+    width: 10%;
+}
+
+/* --- ТАЛАП: Grid класы (екі колонна, 40% ені) --- */
+.grid {
+    display: grid;
+    grid-template-columns: 40% 40%;
+    justify-content: center; /* Ортаға туралау */
+    row-gap: 20px;
+    column-gap: 20px;
+    padding: 20px;
+}
+.grid-item {
+    background-color: #f4f7f6;
+    padding: 15px;
+    border: 1px solid #ccc;
+}
+
+/* --- ТАЛАП: Grid ішіндегі суреттер (100% ені) --- */
+.grid img {
+    width: 100%;
+}
+
+/* --- ТАЛАП: Flex класы --- */
+.flex {
+    display: flex;
+    flex-wrap: wrap; /* Элементтер төменге түседі */
+    justify-content: space-around; /* Арақашықтық */
+    padding: 20px;
+    background-color: #eee;
+}
+.flex div {
+    background-color: #aaa;
+    padding: 20px;
+    margin: 10px;
+    width: 200px;
+}
+
+/* --- Басқа стилдер --- */
+h1 {
+    text-align: center;
+    font-family: 'Georgia', serif;
+    color: #ffffff;
+}
+p {
+    line-height: 1.8;
+}
+main {
+    padding: 20px;
+}
